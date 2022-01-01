@@ -1,5 +1,7 @@
 SolidWire is a wireframe Unity shader designed to emulate the abilities and appearance of a Vectrex console's graphics as closely as possible.
 
+Please read and follow the "Getting started" section for an in-depth guide on how to install and work with this shader.
+
 ## Requirements ##
 
 * Blender v2.8 or higher (models need to be exported using a custom plugin).
