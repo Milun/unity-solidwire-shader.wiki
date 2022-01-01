@@ -4,7 +4,7 @@ Please read and follow the "Getting started" section for an in-depth guide on ho
 
 ## Requirements ##
 
-* Blender v2.8 or higher (models need to be exported using a custom plugin).
+* Blender v2.9 or higher (models need to be exported using a custom plugin).
 
 ## Features ##
 
