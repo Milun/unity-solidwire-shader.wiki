@@ -1,0 +1,1 @@
+* Flat meshes can be hard to click on from within the Unity editor.
