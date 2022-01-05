@@ -14,3 +14,7 @@ Please read and follow the "Getting started" section for an in-depth guide on ho
 * Support for non-manifold / loose edges.
 * Completely texture-free. Edge colours are set using simple materials (in Blender).
 * And more (see "Advanced" page of the wiki).
+
+## Showcase ##
+
+* Check out [Lost in Memory](https://globalgamejam.org/2021/games/lost-memory-2), a Global Game Jam game made utilizing SolidWire!
