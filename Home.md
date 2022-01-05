@@ -13,4 +13,4 @@ Please read and follow the "Getting started" section for an in-depth guide on ho
 * Full control over which edges in the model are drawn.
 * Support for non-manifold / loose edges.
 * Completely texture-free. Edge colours are set using simple materials (in Blender).
-* And more (see "Experimental" page of the wiki).
+* And more (see "Advanced" page of the wiki).
