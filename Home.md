@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/Milun/unity-solidwire-shader/master/wiki/home/pencil.png)
+![](https://raw.githubusercontent.com/Milun/unity-solidwire-shader/master/wiki/home/stickbug.gif)
 
 SolidWire is a wireframe Unity shader designed to emulate the abilities and appearance of a Vectrex console's graphics as closely as possible.
 
