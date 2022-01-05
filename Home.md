@@ -17,6 +17,6 @@ Please read and follow the "Getting started" section for an in-depth guide on ho
 
 ## Showcase ##
 
-* Check out [Lost in Memory](https://globalgamejam.org/2021/games/lost-memory-2), a Global Game Jam game made utilizing SolidWire!
+* Check out [Lost in Memory](https://globalgamejam.org/2021/games/lost-memory-2), a Global Game Jam game made utilizing (an earlier build of) SolidWire!
 
 ![Lost in Memory](https://ggj.s3.amazonaws.com/styles/game_content__wide/games/screenshots/2021/01/296549/lostinmemory_snapshot3_0.png?itok=5PccScji&timestamp=1612082964)
